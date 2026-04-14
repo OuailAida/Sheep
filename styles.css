@@ -1,0 +1,61 @@
+/*CSS*/
+
+
+* {
+  font-family: Arial, sans-serif;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+body {
+  background:linear-gradient(#020024, #090979, #00D4FF);
+}
+
+#container {
+  text-align: center;
+  margin: 200px;
+}
+
+h1 {
+  color: white;
+}
+
+#farmer1 {
+  padding: 10px 80px;
+  font-size: 1.3em;
+  text-align: center;
+}
+
+#farmer2 {
+  padding: 10px 80px;
+  font-size: 1.3em;
+  text-align: center;
+}
+
+#confirm-btn {
+  margin-top: 40px;
+  font-size: 1.5em;
+  font-weight: 700;
+  padding: 20px 60px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  border: none;
+}
+
+#confirm-btn:hover {
+  background-color: rgb(145, 142, 142);
+}
+
+#confirm-btn:active {
+  background-color: rgb(106, 104, 104);
+}
+
+#result {
+  font-size: 1.3em;
+  color: rgb(225, 225, 96);
+}
